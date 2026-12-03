@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "source": "race.boatcast.jp getHoldingList2 DeadlineTimeAll",
+  "updatedAt": "2026-12-03T13:28:15.253Z",
+  "races": {
+    "202612031912": "22:45"
+  }
+}
