@@ -353,6 +353,19 @@
       "payoutYen": 20310,
       "pending": 0,
       "excluded": 0
+    },
+    {
+      "date": "2026-12-09",
+      "matched": 99,
+      "eligible": 27,
+      "notEligible": 72,
+      "unverifiable": 7,
+      "settled": 24,
+      "hits": 14,
+      "stakeYen": 24000,
+      "payoutYen": 31980,
+      "pending": 0,
+      "excluded": 3
     }
   ]
 }
