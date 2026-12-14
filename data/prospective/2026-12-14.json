@@ -1,0 +1,477 @@
+{
+  "date": "2026-12-14",
+  "modelSnapshots": [],
+  "records": [
+    {
+      "raceId": "202612141212",
+      "recordedAt": "2026-12-14T11:14:42.551Z",
+      "deadline": "2026-12-14T20:38:00+09:00",
+      "modelId": "6767571bed18ab2278e39ce85fd9a3c388213c19",
+      "picks": {
+        "3": [
+          {
+            "combo": "1-6-4",
+            "stake": 400
+          },
+          {
+            "combo": "1-6-5",
+            "stake": 300
+          },
+          {
+            "combo": "1-6-3",
+            "stake": 300
+          }
+        ],
+        "5": [
+          {
+            "combo": "1-6-4",
+            "stake": 200
+          },
+          {
+            "combo": "1-6-5",
+            "stake": 200
+          },
+          {
+            "combo": "1-6-3",
+            "stake": 200
+          },
+          {
+            "combo": "1-4-6",
+            "stake": 200
+          },
+          {
+            "combo": "1-5-6",
+            "stake": 200
+          }
+        ],
+        "7": [
+          {
+            "combo": "1-6-4",
+            "stake": 200
+          },
+          {
+            "combo": "1-6-5",
+            "stake": 200
+          },
+          {
+            "combo": "1-6-3",
+            "stake": 200
+          },
+          {
+            "combo": "1-4-6",
+            "stake": 100
+          },
+          {
+            "combo": "1-5-6",
+            "stake": 100
+          },
+          {
+            "combo": "1-6-2",
+            "stake": 100
+          },
+          {
+            "combo": "1-3-6",
+            "stake": 100
+          }
+        ],
+        "10": [
+          {
+            "combo": "1-6-4",
+            "stake": 100
+          },
+          {
+            "combo": "1-6-5",
+            "stake": 100
+          },
+          {
+            "combo": "1-6-3",
+            "stake": 100
+          },
+          {
+            "combo": "1-4-6",
+            "stake": 100
+          },
+          {
+            "combo": "1-5-6",
+            "stake": 100
+          },
+          {
+            "combo": "1-6-2",
+            "stake": 100
+          },
+          {
+            "combo": "1-3-6",
+            "stake": 100
+          },
+          {
+            "combo": "1-2-6",
+            "stake": 100
+          },
+          {
+            "combo": "1-4-5",
+            "stake": 100
+          },
+          {
+            "combo": "1-5-4",
+            "stake": 100
+          }
+        ]
+      },
+      "selectiveFiveConfidence": 0.32442209325284443
+    },
+    {
+      "raceId": "202612141511",
+      "recordedAt": "2026-12-14T11:14:42.551Z",
+      "deadline": "2026-12-14T20:16:00+09:00",
+      "modelId": "6767571bed18ab2278e39ce85fd9a3c388213c19",
+      "picks": {
+        "3": [
+          {
+            "combo": "1-2-3",
+            "stake": 400
+          },
+          {
+            "combo": "1-3-2",
+            "stake": 300
+          },
+          {
+            "combo": "1-2-4",
+            "stake": 300
+          }
+        ],
+        "5": [
+          {
+            "combo": "1-2-3",
+            "stake": 200
+          },
+          {
+            "combo": "1-3-2",
+            "stake": 200
+          },
+          {
+            "combo": "1-2-4",
+            "stake": 200
+          },
+          {
+            "combo": "1-2-5",
+            "stake": 200
+          },
+          {
+            "combo": "1-4-2",
+            "stake": 200
+          }
+        ],
+        "7": [
+          {
+            "combo": "1-2-3",
+            "stake": 200
+          },
+          {
+            "combo": "1-3-2",
+            "stake": 200
+          },
+          {
+            "combo": "1-2-4",
+            "stake": 200
+          },
+          {
+            "combo": "1-2-5",
+            "stake": 100
+          },
+          {
+            "combo": "1-4-2",
+            "stake": 100
+          },
+          {
+            "combo": "1-5-2",
+            "stake": 100
+          },
+          {
+            "combo": "1-3-4",
+            "stake": 100
+          }
+        ],
+        "10": [
+          {
+            "combo": "1-2-3",
+            "stake": 100
+          },
+          {
+            "combo": "1-3-2",
+            "stake": 100
+          },
+          {
+            "combo": "1-2-4",
+            "stake": 100
+          },
+          {
+            "combo": "1-2-5",
+            "stake": 100
+          },
+          {
+            "combo": "1-4-2",
+            "stake": 100
+          },
+          {
+            "combo": "1-5-2",
+            "stake": 100
+          },
+          {
+            "combo": "1-3-4",
+            "stake": 100
+          },
+          {
+            "combo": "1-4-3",
+            "stake": 100
+          },
+          {
+            "combo": "1-3-5",
+            "stake": 100
+          },
+          {
+            "combo": "1-5-3",
+            "stake": 100
+          }
+        ]
+      },
+      "selectiveFiveConfidence": 0.43787782028522876
+    },
+    {
+      "raceId": "202612141512",
+      "recordedAt": "2026-12-14T11:14:42.551Z",
+      "deadline": "2026-12-14T20:45:00+09:00",
+      "modelId": "6767571bed18ab2278e39ce85fd9a3c388213c19",
+      "picks": {
+        "3": [
+          {
+            "combo": "1-2-5",
+            "stake": 400
+          },
+          {
+            "combo": "1-5-2",
+            "stake": 400
+          },
+          {
+            "combo": "1-2-4",
+            "stake": 200
+          }
+        ],
+        "5": [
+          {
+            "combo": "1-2-5",
+            "stake": 300
+          },
+          {
+            "combo": "1-5-2",
+            "stake": 300
+          },
+          {
+            "combo": "1-2-4",
+            "stake": 200
+          },
+          {
+            "combo": "1-5-4",
+            "stake": 100
+          },
+          {
+            "combo": "1-4-2",
+            "stake": 100
+          }
+        ],
+        "7": [
+          {
+            "combo": "1-2-5",
+            "stake": 300
+          },
+          {
+            "combo": "1-5-2",
+            "stake": 200
+          },
+          {
+            "combo": "1-2-4",
+            "stake": 100
+          },
+          {
+            "combo": "1-5-4",
+            "stake": 100
+          },
+          {
+            "combo": "1-4-2",
+            "stake": 100
+          },
+          {
+            "combo": "1-4-5",
+            "stake": 100
+          },
+          {
+            "combo": "1-2-3",
+            "stake": 100
+          }
+        ],
+        "10": [
+          {
+            "combo": "1-2-5",
+            "stake": 100
+          },
+          {
+            "combo": "1-5-2",
+            "stake": 100
+          },
+          {
+            "combo": "1-2-4",
+            "stake": 100
+          },
+          {
+            "combo": "1-5-4",
+            "stake": 100
+          },
+          {
+            "combo": "1-4-2",
+            "stake": 100
+          },
+          {
+            "combo": "1-4-5",
+            "stake": 100
+          },
+          {
+            "combo": "1-2-3",
+            "stake": 100
+          },
+          {
+            "combo": "1-5-3",
+            "stake": 100
+          },
+          {
+            "combo": "2-1-5",
+            "stake": 100
+          },
+          {
+            "combo": "1-2-6",
+            "stake": 100
+          }
+        ]
+      },
+      "selectiveFiveConfidence": 0.5882902318785722
+    },
+    {
+      "raceId": "202612142012",
+      "recordedAt": "2026-12-14T11:14:42.551Z",
+      "deadline": "2026-12-14T20:30:00+09:00",
+      "modelId": "6767571bed18ab2278e39ce85fd9a3c388213c19",
+      "picks": {
+        "3": [
+          {
+            "combo": "1-2-3",
+            "stake": 400
+          },
+          {
+            "combo": "1-3-2",
+            "stake": 300
+          },
+          {
+            "combo": "1-2-5",
+            "stake": 300
+          }
+        ],
+        "5": [
+          {
+            "combo": "1-2-3",
+            "stake": 200
+          },
+          {
+            "combo": "1-3-2",
+            "stake": 200
+          },
+          {
+            "combo": "1-2-5",
+            "stake": 200
+          },
+          {
+            "combo": "1-5-2",
+            "stake": 200
+          },
+          {
+            "combo": "2-1-3",
+            "stake": 200
+          }
+        ],
+        "7": [
+          {
+            "combo": "1-2-3",
+            "stake": 200
+          },
+          {
+            "combo": "1-3-2",
+            "stake": 200
+          },
+          {
+            "combo": "1-2-5",
+            "stake": 200
+          },
+          {
+            "combo": "1-5-2",
+            "stake": 100
+          },
+          {
+            "combo": "2-1-3",
+            "stake": 100
+          },
+          {
+            "combo": "1-3-5",
+            "stake": 100
+          },
+          {
+            "combo": "3-1-2",
+            "stake": 100
+          }
+        ],
+        "10": [
+          {
+            "combo": "1-2-3",
+            "stake": 100
+          },
+          {
+            "combo": "1-3-2",
+            "stake": 100
+          },
+          {
+            "combo": "1-2-5",
+            "stake": 100
+          },
+          {
+            "combo": "1-5-2",
+            "stake": 100
+          },
+          {
+            "combo": "2-1-3",
+            "stake": 100
+          },
+          {
+            "combo": "1-3-5",
+            "stake": 100
+          },
+          {
+            "combo": "3-1-2",
+            "stake": 100
+          },
+          {
+            "combo": "1-5-3",
+            "stake": 100
+          },
+          {
+            "combo": "2-1-5",
+            "stake": 100
+          },
+          {
+            "combo": "1-2-4",
+            "stake": 100
+          }
+        ]
+      },
+      "selectiveFiveConfidence": 0.3015834271372179
+    }
+  ],
+  "schemaVersion": 1,
+  "description": "Before-deadline model picks only; no result data or raw entrant profiles. Model inputs may be revised by upstream.",
+  "source": "BOATRACE公式 番組表・出走表 (programs/race_cards, title, waku10 via official-data pipeline)"
+}
