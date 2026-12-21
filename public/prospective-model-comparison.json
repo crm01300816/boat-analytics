@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:59:04.859Z",
+  "generatedAt": "2026-12-21T22:34:06.303Z",
   "source": "Frozen pre-deadline picks matched to public results; provisional, excludes ambiguous settlements",
   "dateRange": {
     "from": "2026-10-29",
-    "to": "2026-12-20",
-    "days": 36
+    "to": "2026-12-21",
+    "days": 37
   },
   "stability": {
     "3": {
       "eligibleForReview": true,
       "minimumRacesPerPeriod": 100,
       "earlierRaces": 2203,
-      "laterRaces": 1658,
+      "laterRaces": 1754,
       "earlierRoi": 0.7668134362233319,
-      "laterRoi": 0.7111158021712907,
+      "laterRoi": 0.7142702394526796,
       "bothPeriodsAboveBreakEven": false,
       "decision": "NO_STABLE_PROFIT"
     },
@@ -22,9 +22,9 @@
       "eligibleForReview": true,
       "minimumRacesPerPeriod": 100,
       "earlierRaces": 2203,
-      "laterRaces": 1658,
+      "laterRaces": 1754,
       "earlierRoi": 0.7389605083976396,
-      "laterRoi": 0.8092943305186973,
+      "laterRoi": 0.8049258836944128,
       "bothPeriodsAboveBreakEven": false,
       "decision": "NO_STABLE_PROFIT"
     },
@@ -32,9 +32,9 @@
       "eligibleForReview": true,
       "minimumRacesPerPeriod": 100,
       "earlierRaces": 2203,
-      "laterRaces": 1658,
+      "laterRaces": 1754,
       "earlierRoi": 0.7534316840671811,
-      "laterRoi": 0.7605790108564535,
+      "laterRoi": 0.7611687571265678,
       "bothPeriodsAboveBreakEven": false,
       "decision": "NO_STABLE_PROFIT"
     },
@@ -42,9 +42,9 @@
       "eligibleForReview": true,
       "minimumRacesPerPeriod": 100,
       "earlierRaces": 2203,
-      "laterRaces": 1658,
+      "laterRaces": 1754,
       "earlierRoi": 0.7544121652292328,
-      "laterRoi": 0.7752714113389626,
+      "laterRoi": 0.777599771949829,
       "bothPeriodsAboveBreakEven": false,
       "decision": "NO_STABLE_PROFIT"
     }
@@ -79,25 +79,25 @@
     "11": {
       "3": {
         "earlierRaces": 81,
-        "laterRaces": 67,
+        "laterRaces": 75,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "5": {
         "earlierRaces": 81,
-        "laterRaces": 67,
+        "laterRaces": 75,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "7": {
         "earlierRaces": 81,
-        "laterRaces": 67,
+        "laterRaces": 75,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "10": {
         "earlierRaces": 81,
-        "laterRaces": 67,
+        "laterRaces": 75,
         "minimumPerPeriod": 100,
         "eligible": false
       }
@@ -131,25 +131,25 @@
     "13": {
       "3": {
         "earlierRaces": 118,
-        "laterRaces": 101,
+        "laterRaces": 110,
         "minimumPerPeriod": 100,
         "eligible": true
       },
       "5": {
         "earlierRaces": 118,
-        "laterRaces": 101,
+        "laterRaces": 110,
         "minimumPerPeriod": 100,
         "eligible": true
       },
       "7": {
         "earlierRaces": 118,
-        "laterRaces": 101,
+        "laterRaces": 110,
         "minimumPerPeriod": 100,
         "eligible": true
       },
       "10": {
         "earlierRaces": 118,
-        "laterRaces": 101,
+        "laterRaces": 110,
         "minimumPerPeriod": 100,
         "eligible": true
       }
@@ -209,25 +209,25 @@
     "16": {
       "3": {
         "earlierRaces": 27,
-        "laterRaces": 41,
+        "laterRaces": 49,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "5": {
         "earlierRaces": 27,
-        "laterRaces": 41,
+        "laterRaces": 49,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "7": {
         "earlierRaces": 27,
-        "laterRaces": 41,
+        "laterRaces": 49,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "10": {
         "earlierRaces": 27,
-        "laterRaces": 41,
+        "laterRaces": 49,
         "minimumPerPeriod": 100,
         "eligible": false
       }
@@ -287,25 +287,25 @@
     "19": {
       "3": {
         "earlierRaces": 88,
-        "laterRaces": 126,
+        "laterRaces": 135,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "5": {
         "earlierRaces": 88,
-        "laterRaces": 126,
+        "laterRaces": 135,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "7": {
         "earlierRaces": 88,
-        "laterRaces": 126,
+        "laterRaces": 135,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "10": {
         "earlierRaces": 88,
-        "laterRaces": 126,
+        "laterRaces": 135,
         "minimumPerPeriod": 100,
         "eligible": false
       }
@@ -313,25 +313,25 @@
     "20": {
       "3": {
         "earlierRaces": 32,
-        "laterRaces": 64,
+        "laterRaces": 74,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "5": {
         "earlierRaces": 32,
-        "laterRaces": 64,
+        "laterRaces": 74,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "7": {
         "earlierRaces": 32,
-        "laterRaces": 64,
+        "laterRaces": 74,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "10": {
         "earlierRaces": 32,
-        "laterRaces": 64,
+        "laterRaces": 74,
         "minimumPerPeriod": 100,
         "eligible": false
       }
@@ -391,25 +391,25 @@
     "23": {
       "3": {
         "earlierRaces": 47,
-        "laterRaces": 45,
+        "laterRaces": 50,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "5": {
         "earlierRaces": 47,
-        "laterRaces": 45,
+        "laterRaces": 50,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "7": {
         "earlierRaces": 47,
-        "laterRaces": 45,
+        "laterRaces": 50,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "10": {
         "earlierRaces": 47,
-        "laterRaces": 45,
+        "laterRaces": 50,
         "minimumPerPeriod": 100,
         "eligible": false
       }
@@ -443,25 +443,25 @@
     "01": {
       "3": {
         "earlierRaces": 126,
-        "laterRaces": 34,
+        "laterRaces": 46,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "5": {
         "earlierRaces": 126,
-        "laterRaces": 34,
+        "laterRaces": 46,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "7": {
         "earlierRaces": 126,
-        "laterRaces": 34,
+        "laterRaces": 46,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "10": {
         "earlierRaces": 126,
-        "laterRaces": 34,
+        "laterRaces": 46,
         "minimumPerPeriod": 100,
         "eligible": false
       }
@@ -469,25 +469,25 @@
     "02": {
       "3": {
         "earlierRaces": 116,
-        "laterRaces": 82,
+        "laterRaces": 91,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "5": {
         "earlierRaces": 116,
-        "laterRaces": 82,
+        "laterRaces": 91,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "7": {
         "earlierRaces": 116,
-        "laterRaces": 82,
+        "laterRaces": 91,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "10": {
         "earlierRaces": 116,
-        "laterRaces": 82,
+        "laterRaces": 91,
         "minimumPerPeriod": 100,
         "eligible": false
       }
@@ -573,25 +573,25 @@
     "06": {
       "3": {
         "earlierRaces": 73,
-        "laterRaces": 60,
+        "laterRaces": 66,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "5": {
         "earlierRaces": 73,
-        "laterRaces": 60,
+        "laterRaces": 66,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "7": {
         "earlierRaces": 73,
-        "laterRaces": 60,
+        "laterRaces": 66,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "10": {
         "earlierRaces": 73,
-        "laterRaces": 60,
+        "laterRaces": 66,
         "minimumPerPeriod": 100,
         "eligible": false
       }
@@ -599,25 +599,25 @@
     "07": {
       "3": {
         "earlierRaces": 114,
-        "laterRaces": 128,
+        "laterRaces": 140,
         "minimumPerPeriod": 100,
         "eligible": true
       },
       "5": {
         "earlierRaces": 114,
-        "laterRaces": 128,
+        "laterRaces": 140,
         "minimumPerPeriod": 100,
         "eligible": true
       },
       "7": {
         "earlierRaces": 114,
-        "laterRaces": 128,
+        "laterRaces": 140,
         "minimumPerPeriod": 100,
         "eligible": true
       },
       "10": {
         "earlierRaces": 114,
-        "laterRaces": 128,
+        "laterRaces": 140,
         "minimumPerPeriod": 100,
         "eligible": true
       }
@@ -651,25 +651,25 @@
     "09": {
       "3": {
         "earlierRaces": 120,
-        "laterRaces": 29,
+        "laterRaces": 37,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "5": {
         "earlierRaces": 120,
-        "laterRaces": 29,
+        "laterRaces": 37,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "7": {
         "earlierRaces": 120,
-        "laterRaces": 29,
+        "laterRaces": 37,
         "minimumPerPeriod": 100,
         "eligible": false
       },
       "10": {
         "earlierRaces": 120,
-        "laterRaces": 29,
+        "laterRaces": 37,
         "minimumPerPeriod": 100,
         "eligible": false
       }
@@ -719,41 +719,42 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ]
   },
   "overall": {
     "3": {
-      "races": 3861,
-      "hits": 786,
-      "stakeYen": 3861000,
-      "payoutYen": 2868320,
-      "hitRate": 0.20357420357420358,
-      "roi": 0.7428956228956229
+      "races": 3957,
+      "hits": 807,
+      "stakeYen": 3957000,
+      "payoutYen": 2942120,
+      "hitRate": 0.20394238059135708,
+      "roi": 0.7435228708617639
     },
     "5": {
-      "races": 3861,
-      "hits": 1154,
-      "stakeYen": 3861000,
-      "payoutYen": 2969740,
-      "hitRate": 0.29888629888629886,
-      "roi": 0.7691634291634292
+      "races": 3957,
+      "hits": 1185,
+      "stakeYen": 3957000,
+      "payoutYen": 3039770,
+      "hitRate": 0.29946929492039426,
+      "roi": 0.7682006570634319
     },
     "7": {
-      "races": 3861,
-      "hits": 1442,
-      "stakeYen": 3861000,
-      "payoutYen": 2920850,
-      "hitRate": 0.3734783734783735,
-      "roi": 0.7565009065009065
+      "races": 3957,
+      "hits": 1483,
+      "stakeYen": 3957000,
+      "payoutYen": 2994900,
+      "hitRate": 0.3747788728834976,
+      "roi": 0.7568612585291887
     },
     "10": {
-      "races": 3861,
-      "hits": 1794,
-      "stakeYen": 3861000,
-      "payoutYen": 2947370,
-      "hitRate": 0.46464646464646464,
-      "roi": 0.7633695933695934
+      "races": 3957,
+      "hits": 1841,
+      "stakeYen": 3957000,
+      "payoutYen": 3025880,
+      "hitRate": 0.4652514531210513,
+      "roi": 0.7646904220368966
     }
   },
   "earlier": {
@@ -792,36 +793,36 @@
   },
   "later": {
     "3": {
-      "races": 1658,
-      "hits": 351,
-      "stakeYen": 1658000,
-      "payoutYen": 1179030,
-      "hitRate": 0.21170084439083234,
-      "roi": 0.7111158021712907
+      "races": 1754,
+      "hits": 372,
+      "stakeYen": 1754000,
+      "payoutYen": 1252830,
+      "hitRate": 0.2120866590649943,
+      "roi": 0.7142702394526796
     },
     "5": {
-      "races": 1658,
-      "hits": 519,
-      "stakeYen": 1658000,
-      "payoutYen": 1341810,
-      "hitRate": 0.3130277442702051,
-      "roi": 0.8092943305186973
+      "races": 1754,
+      "hits": 550,
+      "stakeYen": 1754000,
+      "payoutYen": 1411840,
+      "hitRate": 0.31356898517673887,
+      "roi": 0.8049258836944128
     },
     "7": {
-      "races": 1658,
-      "hits": 640,
-      "stakeYen": 1658000,
-      "payoutYen": 1261040,
-      "hitRate": 0.38600723763570566,
-      "roi": 0.7605790108564535
+      "races": 1754,
+      "hits": 681,
+      "stakeYen": 1754000,
+      "payoutYen": 1335090,
+      "hitRate": 0.3882554161915621,
+      "roi": 0.7611687571265678
     },
     "10": {
-      "races": 1658,
-      "hits": 786,
-      "stakeYen": 1658000,
-      "payoutYen": 1285400,
-      "hitRate": 0.47406513872135103,
-      "roi": 0.7752714113389626
+      "races": 1754,
+      "hits": 833,
+      "stakeYen": 1754000,
+      "payoutYen": 1363910,
+      "hitRate": 0.4749144811858609,
+      "roi": 0.777599771949829
     }
   },
   "byVenue": {
@@ -932,36 +933,36 @@
     "11": {
       "overall": {
         "3": {
-          "races": 148,
-          "hits": 23,
-          "stakeYen": 148000,
-          "payoutYen": 94030,
-          "hitRate": 0.1554054054054054,
-          "roi": 0.6353378378378378
+          "races": 156,
+          "hits": 24,
+          "stakeYen": 156000,
+          "payoutYen": 98620,
+          "hitRate": 0.15384615384615385,
+          "roi": 0.6321794871794871
         },
         "5": {
-          "races": 148,
-          "hits": 38,
-          "stakeYen": 148000,
-          "payoutYen": 101700,
-          "hitRate": 0.25675675675675674,
-          "roi": 0.6871621621621622
+          "races": 156,
+          "hits": 42,
+          "stakeYen": 156000,
+          "payoutYen": 114790,
+          "hitRate": 0.2692307692307692,
+          "roi": 0.7358333333333333
         },
         "7": {
-          "races": 148,
-          "hits": 50,
-          "stakeYen": 148000,
-          "payoutYen": 108640,
-          "hitRate": 0.33783783783783783,
-          "roi": 0.7340540540540541
+          "races": 156,
+          "hits": 54,
+          "stakeYen": 156000,
+          "payoutYen": 117340,
+          "hitRate": 0.34615384615384615,
+          "roi": 0.7521794871794871
         },
         "10": {
-          "races": 148,
-          "hits": 69,
-          "stakeYen": 148000,
-          "payoutYen": 114280,
-          "hitRate": 0.46621621621621623,
-          "roi": 0.7721621621621622
+          "races": 156,
+          "hits": 73,
+          "stakeYen": 156000,
+          "payoutYen": 121450,
+          "hitRate": 0.46794871794871795,
+          "roi": 0.778525641025641
         }
       },
       "earlier": {
@@ -1000,36 +1001,36 @@
       },
       "later": {
         "3": {
-          "races": 67,
-          "hits": 13,
-          "stakeYen": 67000,
-          "payoutYen": 44890,
-          "hitRate": 0.19402985074626866,
-          "roi": 0.67
+          "races": 75,
+          "hits": 14,
+          "stakeYen": 75000,
+          "payoutYen": 49480,
+          "hitRate": 0.18666666666666668,
+          "roi": 0.6597333333333333
         },
         "5": {
-          "races": 67,
-          "hits": 21,
-          "stakeYen": 67000,
-          "payoutYen": 52770,
-          "hitRate": 0.31343283582089554,
-          "roi": 0.7876119402985075
+          "races": 75,
+          "hits": 25,
+          "stakeYen": 75000,
+          "payoutYen": 65860,
+          "hitRate": 0.3333333333333333,
+          "roi": 0.8781333333333333
         },
         "7": {
-          "races": 67,
-          "hits": 25,
-          "stakeYen": 67000,
-          "payoutYen": 46600,
-          "hitRate": 0.373134328358209,
-          "roi": 0.6955223880597015
+          "races": 75,
+          "hits": 29,
+          "stakeYen": 75000,
+          "payoutYen": 55300,
+          "hitRate": 0.38666666666666666,
+          "roi": 0.7373333333333333
         },
         "10": {
-          "races": 67,
-          "hits": 31,
-          "stakeYen": 67000,
-          "payoutYen": 46490,
-          "hitRate": 0.4626865671641791,
-          "roi": 0.6938805970149253
+          "races": 75,
+          "hits": 35,
+          "stakeYen": 75000,
+          "payoutYen": 53660,
+          "hitRate": 0.4666666666666667,
+          "roi": 0.7154666666666667
         }
       }
     },
@@ -1140,36 +1141,36 @@
     "13": {
       "overall": {
         "3": {
-          "races": 219,
-          "hits": 56,
-          "stakeYen": 219000,
-          "payoutYen": 191700,
-          "hitRate": 0.2557077625570776,
-          "roi": 0.8753424657534247
+          "races": 228,
+          "hits": 58,
+          "stakeYen": 228000,
+          "payoutYen": 195940,
+          "hitRate": 0.2543859649122807,
+          "roi": 0.8593859649122807
         },
         "5": {
-          "races": 219,
-          "hits": 76,
-          "stakeYen": 219000,
-          "payoutYen": 171600,
-          "hitRate": 0.3470319634703196,
-          "roi": 0.7835616438356164
+          "races": 228,
+          "hits": 78,
+          "stakeYen": 228000,
+          "payoutYen": 173720,
+          "hitRate": 0.34210526315789475,
+          "roi": 0.7619298245614035
         },
         "7": {
-          "races": 219,
-          "hits": 98,
-          "stakeYen": 219000,
-          "payoutYen": 176560,
-          "hitRate": 0.4474885844748858,
-          "roi": 0.8062100456621004
+          "races": 228,
+          "hits": 102,
+          "stakeYen": 228000,
+          "payoutYen": 183060,
+          "hitRate": 0.4473684210526316,
+          "roi": 0.8028947368421052
         },
         "10": {
-          "races": 219,
-          "hits": 123,
-          "stakeYen": 219000,
-          "payoutYen": 188140,
-          "hitRate": 0.5616438356164384,
-          "roi": 0.8590867579908675
+          "races": 228,
+          "hits": 127,
+          "stakeYen": 228000,
+          "payoutYen": 193580,
+          "hitRate": 0.5570175438596491,
+          "roi": 0.8490350877192983
         }
       },
       "earlier": {
@@ -1208,36 +1209,36 @@
       },
       "later": {
         "3": {
-          "races": 101,
-          "hits": 29,
-          "stakeYen": 101000,
-          "payoutYen": 88700,
-          "hitRate": 0.2871287128712871,
-          "roi": 0.8782178217821782
+          "races": 110,
+          "hits": 31,
+          "stakeYen": 110000,
+          "payoutYen": 92940,
+          "hitRate": 0.2818181818181818,
+          "roi": 0.8449090909090909
         },
         "5": {
-          "races": 101,
-          "hits": 41,
-          "stakeYen": 101000,
-          "payoutYen": 87040,
-          "hitRate": 0.40594059405940597,
-          "roi": 0.8617821782178218
+          "races": 110,
+          "hits": 43,
+          "stakeYen": 110000,
+          "payoutYen": 89160,
+          "hitRate": 0.39090909090909093,
+          "roi": 0.8105454545454546
         },
         "7": {
-          "races": 101,
-          "hits": 52,
-          "stakeYen": 101000,
-          "payoutYen": 84600,
-          "hitRate": 0.5148514851485149,
-          "roi": 0.8376237623762376
+          "races": 110,
+          "hits": 56,
+          "stakeYen": 110000,
+          "payoutYen": 91100,
+          "hitRate": 0.509090909090909,
+          "roi": 0.8281818181818181
         },
         "10": {
-          "races": 101,
-          "hits": 64,
-          "stakeYen": 101000,
-          "payoutYen": 79560,
-          "hitRate": 0.6336633663366337,
-          "roi": 0.7877227722772278
+          "races": 110,
+          "hits": 68,
+          "stakeYen": 110000,
+          "payoutYen": 85000,
+          "hitRate": 0.6181818181818182,
+          "roi": 0.7727272727272727
         }
       }
     },
@@ -1452,36 +1453,36 @@
     "16": {
       "overall": {
         "3": {
-          "races": 68,
-          "hits": 12,
-          "stakeYen": 68000,
-          "payoutYen": 35360,
-          "hitRate": 0.17647058823529413,
-          "roi": 0.52
+          "races": 76,
+          "hits": 15,
+          "stakeYen": 76000,
+          "payoutYen": 54500,
+          "hitRate": 0.19736842105263158,
+          "roi": 0.7171052631578947
         },
         "5": {
-          "races": 68,
-          "hits": 18,
-          "stakeYen": 68000,
-          "payoutYen": 33000,
-          "hitRate": 0.2647058823529412,
-          "roi": 0.4852941176470588
+          "races": 76,
+          "hits": 21,
+          "stakeYen": 76000,
+          "payoutYen": 45920,
+          "hitRate": 0.27631578947368424,
+          "roi": 0.6042105263157894
         },
         "7": {
-          "races": 68,
-          "hits": 22,
-          "stakeYen": 68000,
-          "payoutYen": 37150,
-          "hitRate": 0.3235294117647059,
-          "roi": 0.5463235294117647
+          "races": 76,
+          "hits": 26,
+          "stakeYen": 76000,
+          "payoutYen": 50620,
+          "hitRate": 0.34210526315789475,
+          "roi": 0.6660526315789473
         },
         "10": {
-          "races": 68,
-          "hits": 28,
-          "stakeYen": 68000,
-          "payoutYen": 37590,
-          "hitRate": 0.4117647058823529,
-          "roi": 0.5527941176470588
+          "races": 76,
+          "hits": 32,
+          "stakeYen": 76000,
+          "payoutYen": 44840,
+          "hitRate": 0.42105263157894735,
+          "roi": 0.59
         }
       },
       "earlier": {
@@ -1520,36 +1521,36 @@
       },
       "later": {
         "3": {
-          "races": 41,
-          "hits": 8,
-          "stakeYen": 41000,
-          "payoutYen": 22700,
-          "hitRate": 0.1951219512195122,
-          "roi": 0.5536585365853659
+          "races": 49,
+          "hits": 11,
+          "stakeYen": 49000,
+          "payoutYen": 41840,
+          "hitRate": 0.22448979591836735,
+          "roi": 0.8538775510204082
         },
         "5": {
-          "races": 41,
-          "hits": 12,
-          "stakeYen": 41000,
-          "payoutYen": 18500,
-          "hitRate": 0.2926829268292683,
-          "roi": 0.45121951219512196
+          "races": 49,
+          "hits": 15,
+          "stakeYen": 49000,
+          "payoutYen": 31420,
+          "hitRate": 0.30612244897959184,
+          "roi": 0.6412244897959184
         },
         "7": {
-          "races": 41,
-          "hits": 14,
-          "stakeYen": 41000,
-          "payoutYen": 20030,
-          "hitRate": 0.34146341463414637,
-          "roi": 0.48853658536585365
+          "races": 49,
+          "hits": 18,
+          "stakeYen": 49000,
+          "payoutYen": 33500,
+          "hitRate": 0.3673469387755102,
+          "roi": 0.6836734693877551
         },
         "10": {
-          "races": 41,
-          "hits": 15,
-          "stakeYen": 41000,
-          "payoutYen": 15460,
-          "hitRate": 0.36585365853658536,
-          "roi": 0.3770731707317073
+          "races": 49,
+          "hits": 19,
+          "stakeYen": 49000,
+          "payoutYen": 22710,
+          "hitRate": 0.3877551020408163,
+          "roi": 0.46346938775510205
         }
       }
     },
@@ -1764,36 +1765,36 @@
     "19": {
       "overall": {
         "3": {
-          "races": 214,
-          "hits": 58,
-          "stakeYen": 214000,
-          "payoutYen": 207680,
-          "hitRate": 0.27102803738317754,
-          "roi": 0.9704672897196261
+          "races": 223,
+          "hits": 60,
+          "stakeYen": 223000,
+          "payoutYen": 212630,
+          "hitRate": 0.26905829596412556,
+          "roi": 0.9534977578475337
         },
         "5": {
-          "races": 214,
-          "hits": 78,
-          "stakeYen": 214000,
-          "payoutYen": 195090,
-          "hitRate": 0.3644859813084112,
-          "roi": 0.9116355140186916
+          "races": 223,
+          "hits": 81,
+          "stakeYen": 223000,
+          "payoutYen": 201630,
+          "hitRate": 0.3632286995515695,
+          "roi": 0.9041704035874439
         },
         "7": {
-          "races": 214,
-          "hits": 92,
-          "stakeYen": 214000,
-          "payoutYen": 182050,
-          "hitRate": 0.42990654205607476,
-          "roi": 0.8507009345794393
+          "races": 223,
+          "hits": 96,
+          "stakeYen": 223000,
+          "payoutYen": 187670,
+          "hitRate": 0.4304932735426009,
+          "roi": 0.8415695067264574
         },
         "10": {
-          "races": 214,
-          "hits": 114,
-          "stakeYen": 214000,
-          "payoutYen": 174510,
-          "hitRate": 0.5327102803738317,
-          "roi": 0.8154672897196261
+          "races": 223,
+          "hits": 118,
+          "stakeYen": 223000,
+          "payoutYen": 178480,
+          "hitRate": 0.5291479820627802,
+          "roi": 0.8003587443946188
         }
       },
       "earlier": {
@@ -1832,72 +1833,72 @@
       },
       "later": {
         "3": {
-          "races": 126,
-          "hits": 33,
-          "stakeYen": 126000,
-          "payoutYen": 104800,
-          "hitRate": 0.2619047619047619,
-          "roi": 0.8317460317460318
+          "races": 135,
+          "hits": 35,
+          "stakeYen": 135000,
+          "payoutYen": 109750,
+          "hitRate": 0.25925925925925924,
+          "roi": 0.812962962962963
         },
         "5": {
-          "races": 126,
-          "hits": 42,
-          "stakeYen": 126000,
-          "payoutYen": 105480,
+          "races": 135,
+          "hits": 45,
+          "stakeYen": 135000,
+          "payoutYen": 112020,
           "hitRate": 0.3333333333333333,
-          "roi": 0.8371428571428572
+          "roi": 0.8297777777777777
         },
         "7": {
-          "races": 126,
-          "hits": 49,
-          "stakeYen": 126000,
-          "payoutYen": 98890,
-          "hitRate": 0.3888888888888889,
-          "roi": 0.7848412698412699
+          "races": 135,
+          "hits": 53,
+          "stakeYen": 135000,
+          "payoutYen": 104510,
+          "hitRate": 0.3925925925925926,
+          "roi": 0.7741481481481481
         },
         "10": {
-          "races": 126,
-          "hits": 66,
-          "stakeYen": 126000,
-          "payoutYen": 114470,
-          "hitRate": 0.5238095238095238,
-          "roi": 0.9084920634920635
+          "races": 135,
+          "hits": 70,
+          "stakeYen": 135000,
+          "payoutYen": 118440,
+          "hitRate": 0.5185185185185185,
+          "roi": 0.8773333333333333
         }
       }
     },
     "20": {
       "overall": {
         "3": {
-          "races": 96,
-          "hits": 17,
-          "stakeYen": 96000,
-          "payoutYen": 42310,
-          "hitRate": 0.17708333333333334,
-          "roi": 0.44072916666666667
+          "races": 106,
+          "hits": 20,
+          "stakeYen": 106000,
+          "payoutYen": 49550,
+          "hitRate": 0.18867924528301888,
+          "roi": 0.4674528301886792
         },
         "5": {
-          "races": 96,
-          "hits": 27,
-          "stakeYen": 96000,
-          "payoutYen": 46570,
-          "hitRate": 0.28125,
-          "roi": 0.48510416666666667
+          "races": 106,
+          "hits": 33,
+          "stakeYen": 106000,
+          "payoutYen": 56950,
+          "hitRate": 0.3113207547169811,
+          "roi": 0.5372641509433962
         },
         "7": {
-          "races": 96,
-          "hits": 35,
-          "stakeYen": 96000,
-          "payoutYen": 46730,
-          "hitRate": 0.3645833333333333,
-          "roi": 0.4867708333333333
+          "races": 106,
+          "hits": 41,
+          "stakeYen": 106000,
+          "payoutYen": 54120,
+          "hitRate": 0.3867924528301887,
+          "roi": 0.5105660377358491
         },
         "10": {
-          "races": 96,
-          "hits": 46,
-          "stakeYen": 96000,
-          "payoutYen": 81240,
-          "hitRate": 0.4791666666666667,
-          "roi": 0.84625
+          "races": 106,
+          "hits": 53,
+          "stakeYen": 106000,
+          "payoutYen": 87740,
+          "hitRate": 0.5,
+          "roi": 0.8277358490566038
         }
       },
       "earlier": {
@@ -1936,36 +1937,36 @@
       },
       "later": {
         "3": {
-          "races": 64,
-          "hits": 10,
-          "stakeYen": 64000,
-          "payoutYen": 23510,
-          "hitRate": 0.15625,
-          "roi": 0.36734375
+          "races": 74,
+          "hits": 13,
+          "stakeYen": 74000,
+          "payoutYen": 30750,
+          "hitRate": 0.17567567567567569,
+          "roi": 0.4155405405405405
         },
         "5": {
-          "races": 64,
-          "hits": 15,
-          "stakeYen": 64000,
-          "payoutYen": 22120,
-          "hitRate": 0.234375,
-          "roi": 0.345625
+          "races": 74,
+          "hits": 21,
+          "stakeYen": 74000,
+          "payoutYen": 32500,
+          "hitRate": 0.28378378378378377,
+          "roi": 0.4391891891891892
         },
         "7": {
-          "races": 64,
-          "hits": 20,
-          "stakeYen": 64000,
-          "payoutYen": 22970,
-          "hitRate": 0.3125,
-          "roi": 0.35890625
+          "races": 74,
+          "hits": 26,
+          "stakeYen": 74000,
+          "payoutYen": 30360,
+          "hitRate": 0.35135135135135137,
+          "roi": 0.41027027027027024
         },
         "10": {
-          "races": 64,
-          "hits": 28,
-          "stakeYen": 64000,
-          "payoutYen": 46030,
-          "hitRate": 0.4375,
-          "roi": 0.71921875
+          "races": 74,
+          "hits": 35,
+          "stakeYen": 74000,
+          "payoutYen": 52530,
+          "hitRate": 0.47297297297297297,
+          "roi": 0.7098648648648649
         }
       }
     },
@@ -2180,36 +2181,36 @@
     "23": {
       "overall": {
         "3": {
-          "races": 92,
-          "hits": 22,
-          "stakeYen": 92000,
-          "payoutYen": 66370,
-          "hitRate": 0.2391304347826087,
-          "roi": 0.7214130434782609
+          "races": 97,
+          "hits": 23,
+          "stakeYen": 97000,
+          "payoutYen": 72250,
+          "hitRate": 0.23711340206185566,
+          "roi": 0.7448453608247423
         },
         "5": {
-          "races": 92,
-          "hits": 31,
-          "stakeYen": 92000,
-          "payoutYen": 67910,
-          "hitRate": 0.33695652173913043,
-          "roi": 0.7381521739130434
+          "races": 97,
+          "hits": 32,
+          "stakeYen": 97000,
+          "payoutYen": 70850,
+          "hitRate": 0.32989690721649484,
+          "roi": 0.7304123711340206
         },
         "7": {
-          "races": 92,
-          "hits": 34,
-          "stakeYen": 92000,
-          "payoutYen": 61340,
-          "hitRate": 0.3695652173913043,
-          "roi": 0.6667391304347826
+          "races": 97,
+          "hits": 37,
+          "stakeYen": 97000,
+          "payoutYen": 68240,
+          "hitRate": 0.38144329896907214,
+          "roi": 0.7035051546391753
         },
         "10": {
-          "races": 92,
-          "hits": 43,
-          "stakeYen": 92000,
-          "payoutYen": 58540,
-          "hitRate": 0.4673913043478261,
-          "roi": 0.6363043478260869
+          "races": 97,
+          "hits": 47,
+          "stakeYen": 97000,
+          "payoutYen": 64470,
+          "hitRate": 0.4845360824742268,
+          "roi": 0.664639175257732
         }
       },
       "earlier": {
@@ -2248,36 +2249,36 @@
       },
       "later": {
         "3": {
-          "races": 45,
-          "hits": 11,
-          "stakeYen": 45000,
-          "payoutYen": 33410,
-          "hitRate": 0.24444444444444444,
-          "roi": 0.7424444444444445
+          "races": 50,
+          "hits": 12,
+          "stakeYen": 50000,
+          "payoutYen": 39290,
+          "hitRate": 0.24,
+          "roi": 0.7858
         },
         "5": {
-          "races": 45,
-          "hits": 18,
-          "stakeYen": 45000,
-          "payoutYen": 43740,
-          "hitRate": 0.4,
-          "roi": 0.972
+          "races": 50,
+          "hits": 19,
+          "stakeYen": 50000,
+          "payoutYen": 46680,
+          "hitRate": 0.38,
+          "roi": 0.9336
         },
         "7": {
-          "races": 45,
-          "hits": 21,
-          "stakeYen": 45000,
-          "payoutYen": 40670,
-          "hitRate": 0.4666666666666667,
-          "roi": 0.9037777777777778
+          "races": 50,
+          "hits": 24,
+          "stakeYen": 50000,
+          "payoutYen": 47570,
+          "hitRate": 0.48,
+          "roi": 0.9514
         },
         "10": {
-          "races": 45,
-          "hits": 28,
-          "stakeYen": 45000,
-          "payoutYen": 43920,
-          "hitRate": 0.6222222222222222,
-          "roi": 0.976
+          "races": 50,
+          "hits": 32,
+          "stakeYen": 50000,
+          "payoutYen": 49850,
+          "hitRate": 0.64,
+          "roi": 0.997
         }
       }
     },
@@ -2388,36 +2389,36 @@
     "01": {
       "overall": {
         "3": {
-          "races": 160,
-          "hits": 30,
-          "stakeYen": 160000,
-          "payoutYen": 91950,
-          "hitRate": 0.1875,
-          "roi": 0.5746875
+          "races": 172,
+          "hits": 32,
+          "stakeYen": 172000,
+          "payoutYen": 99150,
+          "hitRate": 0.18604651162790697,
+          "roi": 0.576453488372093
         },
         "5": {
-          "races": 160,
-          "hits": 39,
-          "stakeYen": 160000,
-          "payoutYen": 76650,
-          "hitRate": 0.24375,
-          "roi": 0.4790625
+          "races": 172,
+          "hits": 41,
+          "stakeYen": 172000,
+          "payoutYen": 81050,
+          "hitRate": 0.23837209302325582,
+          "roi": 0.4712209302325581
         },
         "7": {
-          "races": 160,
-          "hits": 50,
-          "stakeYen": 160000,
-          "payoutYen": 88210,
-          "hitRate": 0.3125,
-          "roi": 0.5513125
+          "races": 172,
+          "hits": 53,
+          "stakeYen": 172000,
+          "payoutYen": 95760,
+          "hitRate": 0.3081395348837209,
+          "roi": 0.5567441860465117
         },
         "10": {
-          "races": 160,
-          "hits": 67,
-          "stakeYen": 160000,
-          "payoutYen": 91800,
-          "hitRate": 0.41875,
-          "roi": 0.57375
+          "races": 172,
+          "hits": 72,
+          "stakeYen": 172000,
+          "payoutYen": 116240,
+          "hitRate": 0.4186046511627907,
+          "roi": 0.6758139534883721
         }
       },
       "earlier": {
@@ -2456,72 +2457,72 @@
       },
       "later": {
         "3": {
-          "races": 34,
-          "hits": 8,
-          "stakeYen": 34000,
-          "payoutYen": 21870,
-          "hitRate": 0.23529411764705882,
-          "roi": 0.643235294117647
+          "races": 46,
+          "hits": 10,
+          "stakeYen": 46000,
+          "payoutYen": 29070,
+          "hitRate": 0.21739130434782608,
+          "roi": 0.6319565217391304
         },
         "5": {
-          "races": 34,
-          "hits": 12,
-          "stakeYen": 34000,
-          "payoutYen": 26050,
-          "hitRate": 0.35294117647058826,
-          "roi": 0.7661764705882353
+          "races": 46,
+          "hits": 14,
+          "stakeYen": 46000,
+          "payoutYen": 30450,
+          "hitRate": 0.30434782608695654,
+          "roi": 0.6619565217391304
         },
         "7": {
-          "races": 34,
-          "hits": 14,
-          "stakeYen": 34000,
-          "payoutYen": 21910,
-          "hitRate": 0.4117647058823529,
-          "roi": 0.6444117647058824
+          "races": 46,
+          "hits": 17,
+          "stakeYen": 46000,
+          "payoutYen": 29460,
+          "hitRate": 0.3695652173913043,
+          "roi": 0.6404347826086957
         },
         "10": {
-          "races": 34,
-          "hits": 15,
-          "stakeYen": 34000,
-          "payoutYen": 16000,
-          "hitRate": 0.4411764705882353,
-          "roi": 0.47058823529411764
+          "races": 46,
+          "hits": 20,
+          "stakeYen": 46000,
+          "payoutYen": 40440,
+          "hitRate": 0.43478260869565216,
+          "roi": 0.8791304347826087
         }
       }
     },
     "02": {
       "overall": {
         "3": {
-          "races": 198,
-          "hits": 25,
-          "stakeYen": 198000,
-          "payoutYen": 114520,
-          "hitRate": 0.12626262626262627,
-          "roi": 0.5783838383838383
+          "races": 207,
+          "hits": 27,
+          "stakeYen": 207000,
+          "payoutYen": 122250,
+          "hitRate": 0.13043478260869565,
+          "roi": 0.5905797101449275
         },
         "5": {
-          "races": 198,
-          "hits": 38,
-          "stakeYen": 198000,
-          "payoutYen": 111280,
-          "hitRate": 0.1919191919191919,
-          "roi": 0.562020202020202
+          "races": 207,
+          "hits": 40,
+          "stakeYen": 207000,
+          "payoutYen": 115500,
+          "hitRate": 0.1932367149758454,
+          "roi": 0.5579710144927537
         },
         "7": {
-          "races": 198,
-          "hits": 56,
-          "stakeYen": 198000,
-          "payoutYen": 126360,
-          "hitRate": 0.2828282828282828,
-          "roi": 0.6381818181818182
+          "races": 207,
+          "hits": 60,
+          "stakeYen": 207000,
+          "payoutYen": 133540,
+          "hitRate": 0.2898550724637681,
+          "roi": 0.6451207729468599
         },
         "10": {
-          "races": 198,
-          "hits": 75,
-          "stakeYen": 198000,
-          "payoutYen": 149580,
-          "hitRate": 0.3787878787878788,
-          "roi": 0.7554545454545455
+          "races": 207,
+          "hits": 81,
+          "stakeYen": 207000,
+          "payoutYen": 160070,
+          "hitRate": 0.391304347826087,
+          "roi": 0.7732850241545893
         }
       },
       "earlier": {
@@ -2560,36 +2561,36 @@
       },
       "later": {
         "3": {
-          "races": 82,
-          "hits": 10,
-          "stakeYen": 82000,
-          "payoutYen": 34930,
-          "hitRate": 0.12195121951219512,
-          "roi": 0.42597560975609755
+          "races": 91,
+          "hits": 12,
+          "stakeYen": 91000,
+          "payoutYen": 42660,
+          "hitRate": 0.13186813186813187,
+          "roi": 0.4687912087912088
         },
         "5": {
-          "races": 82,
-          "hits": 13,
-          "stakeYen": 82000,
-          "payoutYen": 34580,
-          "hitRate": 0.15853658536585366,
-          "roi": 0.4217073170731707
+          "races": 91,
+          "hits": 15,
+          "stakeYen": 91000,
+          "payoutYen": 38800,
+          "hitRate": 0.16483516483516483,
+          "roi": 0.42637362637362636
         },
         "7": {
-          "races": 82,
-          "hits": 16,
-          "stakeYen": 82000,
-          "payoutYen": 38680,
-          "hitRate": 0.1951219512195122,
-          "roi": 0.4717073170731707
+          "races": 91,
+          "hits": 20,
+          "stakeYen": 91000,
+          "payoutYen": 45860,
+          "hitRate": 0.21978021978021978,
+          "roi": 0.503956043956044
         },
         "10": {
-          "races": 82,
-          "hits": 26,
-          "stakeYen": 82000,
-          "payoutYen": 64830,
-          "hitRate": 0.3170731707317073,
-          "roi": 0.790609756097561
+          "races": 91,
+          "hits": 32,
+          "stakeYen": 91000,
+          "payoutYen": 75320,
+          "hitRate": 0.3516483516483517,
+          "roi": 0.8276923076923077
         }
       }
     },
@@ -2908,36 +2909,36 @@
     "06": {
       "overall": {
         "3": {
-          "races": 133,
+          "races": 139,
           "hits": 25,
-          "stakeYen": 133000,
+          "stakeYen": 139000,
           "payoutYen": 91440,
-          "hitRate": 0.18796992481203006,
-          "roi": 0.6875187969924812
+          "hitRate": 0.17985611510791366,
+          "roi": 0.657841726618705
         },
         "5": {
-          "races": 133,
+          "races": 139,
           "hits": 38,
-          "stakeYen": 133000,
+          "stakeYen": 139000,
           "payoutYen": 101940,
-          "hitRate": 0.2857142857142857,
-          "roi": 0.7664661654135339
+          "hitRate": 0.2733812949640288,
+          "roi": 0.7333812949640288
         },
         "7": {
-          "races": 133,
+          "races": 139,
           "hits": 51,
-          "stakeYen": 133000,
+          "stakeYen": 139000,
           "payoutYen": 110030,
-          "hitRate": 0.38345864661654133,
-          "roi": 0.8272932330827067
+          "hitRate": 0.3669064748201439,
+          "roi": 0.7915827338129496
         },
         "10": {
-          "races": 133,
+          "races": 139,
           "hits": 60,
-          "stakeYen": 133000,
+          "stakeYen": 139000,
           "payoutYen": 107650,
-          "hitRate": 0.45112781954887216,
-          "roi": 0.8093984962406015
+          "hitRate": 0.4316546762589928,
+          "roi": 0.7744604316546763
         }
       },
       "earlier": {
@@ -2976,72 +2977,72 @@
       },
       "later": {
         "3": {
-          "races": 60,
+          "races": 66,
           "hits": 12,
-          "stakeYen": 60000,
+          "stakeYen": 66000,
           "payoutYen": 32140,
-          "hitRate": 0.2,
-          "roi": 0.5356666666666666
+          "hitRate": 0.18181818181818182,
+          "roi": 0.486969696969697
         },
         "5": {
-          "races": 60,
+          "races": 66,
           "hits": 21,
-          "stakeYen": 60000,
+          "stakeYen": 66000,
           "payoutYen": 46760,
-          "hitRate": 0.35,
-          "roi": 0.7793333333333333
+          "hitRate": 0.3181818181818182,
+          "roi": 0.7084848484848485
         },
         "7": {
-          "races": 60,
+          "races": 66,
           "hits": 26,
-          "stakeYen": 60000,
+          "stakeYen": 66000,
           "payoutYen": 40820,
-          "hitRate": 0.43333333333333335,
-          "roi": 0.6803333333333333
+          "hitRate": 0.3939393939393939,
+          "roi": 0.6184848484848485
         },
         "10": {
-          "races": 60,
+          "races": 66,
           "hits": 29,
-          "stakeYen": 60000,
+          "stakeYen": 66000,
           "payoutYen": 47320,
-          "hitRate": 0.48333333333333334,
-          "roi": 0.7886666666666666
+          "hitRate": 0.4393939393939394,
+          "roi": 0.7169696969696969
         }
       }
     },
     "07": {
       "overall": {
         "3": {
-          "races": 242,
-          "hits": 57,
-          "stakeYen": 242000,
-          "payoutYen": 185020,
-          "hitRate": 0.23553719008264462,
-          "roi": 0.7645454545454545
+          "races": 254,
+          "hits": 59,
+          "stakeYen": 254000,
+          "payoutYen": 189850,
+          "hitRate": 0.23228346456692914,
+          "roi": 0.7474409448818897
         },
         "5": {
-          "races": 242,
-          "hits": 74,
-          "stakeYen": 242000,
-          "payoutYen": 175510,
-          "hitRate": 0.30578512396694213,
-          "roi": 0.7252479338842975
+          "races": 254,
+          "hits": 78,
+          "stakeYen": 254000,
+          "payoutYen": 182150,
+          "hitRate": 0.30708661417322836,
+          "roi": 0.7171259842519685
         },
         "7": {
-          "races": 242,
-          "hits": 96,
-          "stakeYen": 242000,
-          "payoutYen": 177540,
-          "hitRate": 0.39669421487603307,
-          "roi": 0.7336363636363636
+          "races": 254,
+          "hits": 100,
+          "stakeYen": 254000,
+          "payoutYen": 182280,
+          "hitRate": 0.3937007874015748,
+          "roi": 0.7176377952755906
         },
         "10": {
-          "races": 242,
-          "hits": 115,
-          "stakeYen": 242000,
-          "payoutYen": 172810,
-          "hitRate": 0.47520661157024796,
-          "roi": 0.7140909090909091
+          "races": 254,
+          "hits": 119,
+          "stakeYen": 254000,
+          "payoutYen": 176130,
+          "hitRate": 0.468503937007874,
+          "roi": 0.6934251968503937
         }
       },
       "earlier": {
@@ -3080,36 +3081,36 @@
       },
       "later": {
         "3": {
-          "races": 128,
-          "hits": 30,
-          "stakeYen": 128000,
-          "payoutYen": 95180,
-          "hitRate": 0.234375,
-          "roi": 0.74359375
+          "races": 140,
+          "hits": 32,
+          "stakeYen": 140000,
+          "payoutYen": 100010,
+          "hitRate": 0.22857142857142856,
+          "roi": 0.7143571428571428
         },
         "5": {
-          "races": 128,
-          "hits": 37,
-          "stakeYen": 128000,
-          "payoutYen": 83550,
-          "hitRate": 0.2890625,
-          "roi": 0.652734375
+          "races": 140,
+          "hits": 41,
+          "stakeYen": 140000,
+          "payoutYen": 90190,
+          "hitRate": 0.29285714285714287,
+          "roi": 0.6442142857142857
         },
         "7": {
-          "races": 128,
-          "hits": 47,
-          "stakeYen": 128000,
-          "payoutYen": 79520,
-          "hitRate": 0.3671875,
-          "roi": 0.62125
+          "races": 140,
+          "hits": 51,
+          "stakeYen": 140000,
+          "payoutYen": 84260,
+          "hitRate": 0.36428571428571427,
+          "roi": 0.6018571428571429
         },
         "10": {
-          "races": 128,
-          "hits": 53,
-          "stakeYen": 128000,
-          "payoutYen": 66880,
-          "hitRate": 0.4140625,
-          "roi": 0.5225
+          "races": 140,
+          "hits": 57,
+          "stakeYen": 140000,
+          "payoutYen": 70200,
+          "hitRate": 0.40714285714285714,
+          "roi": 0.5014285714285714
         }
       }
     },
@@ -3220,36 +3221,36 @@
     "09": {
       "overall": {
         "3": {
-          "races": 149,
-          "hits": 27,
-          "stakeYen": 149000,
-          "payoutYen": 103080,
-          "hitRate": 0.18120805369127516,
-          "roi": 0.6918120805369128
+          "races": 157,
+          "hits": 30,
+          "stakeYen": 157000,
+          "payoutYen": 111080,
+          "hitRate": 0.1910828025477707,
+          "roi": 0.707515923566879
         },
         "5": {
-          "races": 149,
-          "hits": 39,
-          "stakeYen": 149000,
-          "payoutYen": 93520,
-          "hitRate": 0.26174496644295303,
-          "roi": 0.6276510067114094
+          "races": 157,
+          "hits": 43,
+          "stakeYen": 157000,
+          "payoutYen": 100300,
+          "hitRate": 0.27388535031847133,
+          "roi": 0.6388535031847133
         },
         "7": {
-          "races": 149,
-          "hits": 51,
-          "stakeYen": 149000,
-          "payoutYen": 98760,
-          "hitRate": 0.3422818791946309,
-          "roi": 0.6628187919463088
+          "races": 157,
+          "hits": 56,
+          "stakeYen": 157000,
+          "payoutYen": 104760,
+          "hitRate": 0.35668789808917195,
+          "roi": 0.6672611464968153
         },
         "10": {
-          "races": 149,
-          "hits": 64,
-          "stakeYen": 149000,
-          "payoutYen": 95410,
-          "hitRate": 0.42953020134228187,
-          "roi": 0.6403355704697986
+          "races": 157,
+          "hits": 69,
+          "stakeYen": 157000,
+          "payoutYen": 99410,
+          "hitRate": 0.4394904458598726,
+          "roi": 0.6331847133757962
         }
       },
       "earlier": {
@@ -3288,36 +3289,36 @@
       },
       "later": {
         "3": {
-          "races": 29,
-          "hits": 4,
-          "stakeYen": 29000,
-          "payoutYen": 11680,
-          "hitRate": 0.13793103448275862,
-          "roi": 0.4027586206896552
+          "races": 37,
+          "hits": 7,
+          "stakeYen": 37000,
+          "payoutYen": 19680,
+          "hitRate": 0.1891891891891892,
+          "roi": 0.5318918918918919
         },
         "5": {
-          "races": 29,
-          "hits": 7,
-          "stakeYen": 29000,
-          "payoutYen": 15680,
-          "hitRate": 0.2413793103448276,
-          "roi": 0.5406896551724137
+          "races": 37,
+          "hits": 11,
+          "stakeYen": 37000,
+          "payoutYen": 22460,
+          "hitRate": 0.2972972972972973,
+          "roi": 0.607027027027027
         },
         "7": {
-          "races": 29,
-          "hits": 11,
-          "stakeYen": 29000,
-          "payoutYen": 18140,
-          "hitRate": 0.3793103448275862,
-          "roi": 0.6255172413793103
+          "races": 37,
+          "hits": 16,
+          "stakeYen": 37000,
+          "payoutYen": 24140,
+          "hitRate": 0.43243243243243246,
+          "roi": 0.6524324324324324
         },
         "10": {
-          "races": 29,
-          "hits": 16,
-          "stakeYen": 29000,
-          "payoutYen": 26270,
-          "hitRate": 0.5517241379310345,
-          "roi": 0.9058620689655172
+          "races": 37,
+          "hits": 21,
+          "stakeYen": 37000,
+          "payoutYen": 30270,
+          "hitRate": 0.5675675675675675,
+          "roi": 0.8181081081081081
         }
       }
     }
