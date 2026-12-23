@@ -1645,6 +1645,34 @@
         "まくり差し": 18,
         "差し": 8
       }
+    },
+    {
+      "date": "2026-12-23",
+      "results": 168,
+      "payoutRows": 168,
+      "joined": 168,
+      "waveObservations": 168,
+      "averageWaveCm": 1.1,
+      "maxWaveCm": 4,
+      "wave10CmOrMore": 0,
+      "windObservations": 168,
+      "averageWindMps": 1.23,
+      "winnerOneRate": 63.69,
+      "winnerValid": 168,
+      "averageTrifectaPayoutYen": 6027.92,
+      "trifectaPayoutObservations": 168,
+      "weatherCounts": {
+        "晴": 37,
+        "曇り": 120,
+        "雨": 11
+      },
+      "winningMethodCounts": {
+        "逃げ": 104,
+        "まくり差し": 17,
+        "抜き": 11,
+        "差し": 13,
+        "まくり": 23
+      }
     }
   ]
 }
