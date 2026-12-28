@@ -19174,6 +19174,541 @@
           }
         }
       }
+    },
+    {
+      "date": "2026-12-28",
+      "captured": 108,
+      "pending": 0,
+      "excluded": 7,
+      "settled": 101,
+      "byCount": {
+        "3": {
+          "predictions": 101,
+          "settled": 101,
+          "hits": 20,
+          "stakeYen": 101000,
+          "payoutYen": 56500,
+          "hitRate": 0.19801980198019803,
+          "provisionalRoi": 0.5594059405940595
+        },
+        "5": {
+          "predictions": 101,
+          "settled": 101,
+          "hits": 26,
+          "stakeYen": 101000,
+          "payoutYen": 49100,
+          "hitRate": 0.25742574257425743,
+          "provisionalRoi": 0.4861386138613861
+        },
+        "7": {
+          "predictions": 101,
+          "settled": 101,
+          "hits": 36,
+          "stakeYen": 101000,
+          "payoutYen": 58400,
+          "hitRate": 0.3564356435643564,
+          "provisionalRoi": 0.5782178217821782
+        },
+        "10": {
+          "predictions": 101,
+          "settled": 101,
+          "hits": 42,
+          "stakeYen": 101000,
+          "payoutYen": 60930,
+          "hitRate": 0.4158415841584158,
+          "provisionalRoi": 0.6032673267326732
+        }
+      },
+      "selectiveFive": {
+        "eligible": 32,
+        "pending": 0,
+        "excluded": 1,
+        "settled": 31,
+        "hits": 13,
+        "stakeYen": 31000,
+        "payoutYen": 22680,
+        "hitRate": 0.41935483870967744,
+        "provisionalRoi": 0.7316129032258064,
+        "missingConfidence": 0
+      },
+      "byVenue": {
+        "10": {
+          "3": {
+            "settled": 2,
+            "hits": 1,
+            "stakeYen": 2000,
+            "payoutYen": 2340,
+            "hitRate": 0.5,
+            "provisionalRoi": 1.17
+          },
+          "5": {
+            "settled": 2,
+            "hits": 1,
+            "stakeYen": 2000,
+            "payoutYen": 1560,
+            "hitRate": 0.5,
+            "provisionalRoi": 0.78
+          },
+          "7": {
+            "settled": 2,
+            "hits": 1,
+            "stakeYen": 2000,
+            "payoutYen": 1560,
+            "hitRate": 0.5,
+            "provisionalRoi": 0.78
+          },
+          "10": {
+            "settled": 2,
+            "hits": 1,
+            "stakeYen": 2000,
+            "payoutYen": 780,
+            "hitRate": 0.5,
+            "provisionalRoi": 0.39
+          }
+        },
+        "12": {
+          "3": {
+            "settled": 10,
+            "hits": 0,
+            "stakeYen": 10000,
+            "payoutYen": 0,
+            "hitRate": 0,
+            "provisionalRoi": 0
+          },
+          "5": {
+            "settled": 10,
+            "hits": 0,
+            "stakeYen": 10000,
+            "payoutYen": 0,
+            "hitRate": 0,
+            "provisionalRoi": 0
+          },
+          "7": {
+            "settled": 10,
+            "hits": 0,
+            "stakeYen": 10000,
+            "payoutYen": 0,
+            "hitRate": 0,
+            "provisionalRoi": 0
+          },
+          "10": {
+            "settled": 10,
+            "hits": 1,
+            "stakeYen": 10000,
+            "payoutYen": 2190,
+            "hitRate": 0.1,
+            "provisionalRoi": 0.219
+          }
+        },
+        "14": {
+          "3": {
+            "settled": 3,
+            "hits": 0,
+            "stakeYen": 3000,
+            "payoutYen": 0,
+            "hitRate": 0,
+            "provisionalRoi": 0
+          },
+          "5": {
+            "settled": 3,
+            "hits": 0,
+            "stakeYen": 3000,
+            "payoutYen": 0,
+            "hitRate": 0,
+            "provisionalRoi": 0
+          },
+          "7": {
+            "settled": 3,
+            "hits": 1,
+            "stakeYen": 3000,
+            "payoutYen": 3920,
+            "hitRate": 0.3333333333333333,
+            "provisionalRoi": 1.3066666666666666
+          },
+          "10": {
+            "settled": 3,
+            "hits": 1,
+            "stakeYen": 3000,
+            "payoutYen": 3920,
+            "hitRate": 0.3333333333333333,
+            "provisionalRoi": 1.3066666666666666
+          }
+        },
+        "16": {
+          "3": {
+            "settled": 7,
+            "hits": 1,
+            "stakeYen": 7000,
+            "payoutYen": 3870,
+            "hitRate": 0.14285714285714285,
+            "provisionalRoi": 0.5528571428571428
+          },
+          "5": {
+            "settled": 7,
+            "hits": 1,
+            "stakeYen": 7000,
+            "payoutYen": 2580,
+            "hitRate": 0.14285714285714285,
+            "provisionalRoi": 0.36857142857142855
+          },
+          "7": {
+            "settled": 7,
+            "hits": 2,
+            "stakeYen": 7000,
+            "payoutYen": 5810,
+            "hitRate": 0.2857142857142857,
+            "provisionalRoi": 0.83
+          },
+          "10": {
+            "settled": 7,
+            "hits": 3,
+            "stakeYen": 7000,
+            "payoutYen": 10900,
+            "hitRate": 0.42857142857142855,
+            "provisionalRoi": 1.5571428571428572
+          }
+        },
+        "17": {
+          "3": {
+            "settled": 6,
+            "hits": 0,
+            "stakeYen": 6000,
+            "payoutYen": 0,
+            "hitRate": 0,
+            "provisionalRoi": 0
+          },
+          "5": {
+            "settled": 6,
+            "hits": 0,
+            "stakeYen": 6000,
+            "payoutYen": 0,
+            "hitRate": 0,
+            "provisionalRoi": 0
+          },
+          "7": {
+            "settled": 6,
+            "hits": 1,
+            "stakeYen": 6000,
+            "payoutYen": 1010,
+            "hitRate": 0.16666666666666666,
+            "provisionalRoi": 0.16833333333333333
+          },
+          "10": {
+            "settled": 6,
+            "hits": 2,
+            "stakeYen": 6000,
+            "payoutYen": 2250,
+            "hitRate": 0.3333333333333333,
+            "provisionalRoi": 0.375
+          }
+        },
+        "18": {
+          "3": {
+            "settled": 3,
+            "hits": 0,
+            "stakeYen": 3000,
+            "payoutYen": 0,
+            "hitRate": 0,
+            "provisionalRoi": 0
+          },
+          "5": {
+            "settled": 3,
+            "hits": 0,
+            "stakeYen": 3000,
+            "payoutYen": 0,
+            "hitRate": 0,
+            "provisionalRoi": 0
+          },
+          "7": {
+            "settled": 3,
+            "hits": 0,
+            "stakeYen": 3000,
+            "payoutYen": 0,
+            "hitRate": 0,
+            "provisionalRoi": 0
+          },
+          "10": {
+            "settled": 3,
+            "hits": 0,
+            "stakeYen": 3000,
+            "payoutYen": 0,
+            "hitRate": 0,
+            "provisionalRoi": 0
+          }
+        },
+        "20": {
+          "3": {
+            "settled": 12,
+            "hits": 6,
+            "stakeYen": 12000,
+            "payoutYen": 11570,
+            "hitRate": 0.5,
+            "provisionalRoi": 0.9641666666666666
+          },
+          "5": {
+            "settled": 12,
+            "hits": 6,
+            "stakeYen": 12000,
+            "payoutYen": 7670,
+            "hitRate": 0.5,
+            "provisionalRoi": 0.6391666666666667
+          },
+          "7": {
+            "settled": 12,
+            "hits": 8,
+            "stakeYen": 12000,
+            "payoutYen": 10420,
+            "hitRate": 0.6666666666666666,
+            "provisionalRoi": 0.8683333333333333
+          },
+          "10": {
+            "settled": 12,
+            "hits": 9,
+            "stakeYen": 12000,
+            "payoutYen": 9970,
+            "hitRate": 0.75,
+            "provisionalRoi": 0.8308333333333333
+          }
+        },
+        "24": {
+          "3": {
+            "settled": 12,
+            "hits": 3,
+            "stakeYen": 12000,
+            "payoutYen": 10840,
+            "hitRate": 0.25,
+            "provisionalRoi": 0.9033333333333333
+          },
+          "5": {
+            "settled": 12,
+            "hits": 3,
+            "stakeYen": 12000,
+            "payoutYen": 6270,
+            "hitRate": 0.25,
+            "provisionalRoi": 0.5225
+          },
+          "7": {
+            "settled": 12,
+            "hits": 4,
+            "stakeYen": 12000,
+            "payoutYen": 6690,
+            "hitRate": 0.3333333333333333,
+            "provisionalRoi": 0.5575
+          },
+          "10": {
+            "settled": 12,
+            "hits": 5,
+            "stakeYen": 12000,
+            "payoutYen": 4800,
+            "hitRate": 0.4166666666666667,
+            "provisionalRoi": 0.4
+          }
+        },
+        "01": {
+          "3": {
+            "settled": 7,
+            "hits": 1,
+            "stakeYen": 7000,
+            "payoutYen": 3120,
+            "hitRate": 0.14285714285714285,
+            "provisionalRoi": 0.44571428571428573
+          },
+          "5": {
+            "settled": 7,
+            "hits": 2,
+            "stakeYen": 7000,
+            "payoutYen": 3940,
+            "hitRate": 0.2857142857142857,
+            "provisionalRoi": 0.5628571428571428
+          },
+          "7": {
+            "settled": 7,
+            "hits": 2,
+            "stakeYen": 7000,
+            "payoutYen": 2750,
+            "hitRate": 0.2857142857142857,
+            "provisionalRoi": 0.39285714285714285
+          },
+          "10": {
+            "settled": 7,
+            "hits": 2,
+            "stakeYen": 7000,
+            "payoutYen": 1970,
+            "hitRate": 0.2857142857142857,
+            "provisionalRoi": 0.2814285714285714
+          }
+        },
+        "02": {
+          "3": {
+            "settled": 7,
+            "hits": 1,
+            "stakeYen": 7000,
+            "payoutYen": 7680,
+            "hitRate": 0.14285714285714285,
+            "provisionalRoi": 1.0971428571428572
+          },
+          "5": {
+            "settled": 7,
+            "hits": 1,
+            "stakeYen": 7000,
+            "payoutYen": 3840,
+            "hitRate": 0.14285714285714285,
+            "provisionalRoi": 0.5485714285714286
+          },
+          "7": {
+            "settled": 7,
+            "hits": 2,
+            "stakeYen": 7000,
+            "payoutYen": 5210,
+            "hitRate": 0.2857142857142857,
+            "provisionalRoi": 0.7442857142857143
+          },
+          "10": {
+            "settled": 7,
+            "hits": 2,
+            "stakeYen": 7000,
+            "payoutYen": 3290,
+            "hitRate": 0.2857142857142857,
+            "provisionalRoi": 0.47
+          }
+        },
+        "03": {
+          "3": {
+            "settled": 7,
+            "hits": 2,
+            "stakeYen": 7000,
+            "payoutYen": 3480,
+            "hitRate": 0.2857142857142857,
+            "provisionalRoi": 0.49714285714285716
+          },
+          "5": {
+            "settled": 7,
+            "hits": 3,
+            "stakeYen": 7000,
+            "payoutYen": 4900,
+            "hitRate": 0.42857142857142855,
+            "provisionalRoi": 0.7
+          },
+          "7": {
+            "settled": 7,
+            "hits": 4,
+            "stakeYen": 7000,
+            "payoutYen": 5170,
+            "hitRate": 0.5714285714285714,
+            "provisionalRoi": 0.7385714285714285
+          },
+          "10": {
+            "settled": 7,
+            "hits": 4,
+            "stakeYen": 7000,
+            "payoutYen": 4010,
+            "hitRate": 0.5714285714285714,
+            "provisionalRoi": 0.5728571428571428
+          }
+        },
+        "04": {
+          "3": {
+            "settled": 7,
+            "hits": 1,
+            "stakeYen": 7000,
+            "payoutYen": 1880,
+            "hitRate": 0.14285714285714285,
+            "provisionalRoi": 0.26857142857142857
+          },
+          "5": {
+            "settled": 7,
+            "hits": 3,
+            "stakeYen": 7000,
+            "payoutYen": 4360,
+            "hitRate": 0.42857142857142855,
+            "provisionalRoi": 0.6228571428571429
+          },
+          "7": {
+            "settled": 7,
+            "hits": 3,
+            "stakeYen": 7000,
+            "payoutYen": 3350,
+            "hitRate": 0.42857142857142855,
+            "provisionalRoi": 0.4785714285714286
+          },
+          "10": {
+            "settled": 7,
+            "hits": 4,
+            "stakeYen": 7000,
+            "payoutYen": 7270,
+            "hitRate": 0.5714285714285714,
+            "provisionalRoi": 1.0385714285714285
+          }
+        },
+        "05": {
+          "3": {
+            "settled": 7,
+            "hits": 1,
+            "stakeYen": 7000,
+            "payoutYen": 1360,
+            "hitRate": 0.14285714285714285,
+            "provisionalRoi": 0.19428571428571428
+          },
+          "5": {
+            "settled": 7,
+            "hits": 2,
+            "stakeYen": 7000,
+            "payoutYen": 2000,
+            "hitRate": 0.2857142857142857,
+            "provisionalRoi": 0.2857142857142857
+          },
+          "7": {
+            "settled": 7,
+            "hits": 2,
+            "stakeYen": 7000,
+            "payoutYen": 1340,
+            "hitRate": 0.2857142857142857,
+            "provisionalRoi": 0.19142857142857142
+          },
+          "10": {
+            "settled": 7,
+            "hits": 2,
+            "stakeYen": 7000,
+            "payoutYen": 1000,
+            "hitRate": 0.2857142857142857,
+            "provisionalRoi": 0.14285714285714285
+          }
+        },
+        "07": {
+          "3": {
+            "settled": 11,
+            "hits": 3,
+            "stakeYen": 11000,
+            "payoutYen": 10360,
+            "hitRate": 0.2727272727272727,
+            "provisionalRoi": 0.9418181818181818
+          },
+          "5": {
+            "settled": 11,
+            "hits": 4,
+            "stakeYen": 11000,
+            "payoutYen": 11980,
+            "hitRate": 0.36363636363636365,
+            "provisionalRoi": 1.089090909090909
+          },
+          "7": {
+            "settled": 11,
+            "hits": 6,
+            "stakeYen": 11000,
+            "payoutYen": 11170,
+            "hitRate": 0.5454545454545454,
+            "provisionalRoi": 1.0154545454545454
+          },
+          "10": {
+            "settled": 11,
+            "hits": 6,
+            "stakeYen": 11000,
+            "payoutYen": 8580,
+            "hitRate": 0.5454545454545454,
+            "provisionalRoi": 0.78
+          }
+        }
+      }
     }
   ]
 }
