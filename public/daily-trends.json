@@ -1905,6 +1905,35 @@
         "抜き": 11,
         "恵まれ": 1
       }
+    },
+    {
+      "date": "2027-01-01",
+      "results": 144,
+      "payoutRows": 144,
+      "joined": 144,
+      "waveObservations": 144,
+      "averageWaveCm": 4.81,
+      "maxWaveCm": 9,
+      "wave10CmOrMore": 0,
+      "windObservations": 144,
+      "averageWindMps": 5.56,
+      "winnerOneRate": 52.08,
+      "winnerValid": 144,
+      "averageTrifectaPayoutYen": 7217.85,
+      "trifectaPayoutObservations": 144,
+      "weatherCounts": {
+        "晴": 75,
+        "曇り": 39,
+        "雪": 27,
+        "雨": 3
+      },
+      "winningMethodCounts": {
+        "まくり差し": 19,
+        "逃げ": 67,
+        "差し": 23,
+        "抜き": 17,
+        "まくり": 18
+      }
     }
   ]
 }

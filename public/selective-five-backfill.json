@@ -613,6 +613,19 @@
       "payoutYen": 29950,
       "pending": 0,
       "excluded": 1
+    },
+    {
+      "date": "2027-01-01",
+      "matched": 96,
+      "eligible": 33,
+      "notEligible": 63,
+      "unverifiable": 0,
+      "settled": 22,
+      "hits": 9,
+      "stakeYen": 22000,
+      "payoutYen": 16090,
+      "pending": 10,
+      "excluded": 1
     }
   ]
 }
