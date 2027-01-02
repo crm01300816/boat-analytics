@@ -41,13 +41,15 @@ jobs:
         run: node scripts/backfill-selective-five.mjs
       - name: Compare frozen predictions across venues, bet counts and chronological periods
         run: node scripts/compare-prospective.mjs
+      - name: Score all frozen five-point picks
+        run: node scripts/forward-five.mjs score
       - name: Commit only derived public daily totals
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          git add -- public/daily-trends.json public/prospective-summary.json public/prospective-model-comparison.json public/selective-five-backfill.json public/data/ data/frame-index.json
+          git add -- public/forward-five.json public/forward-learning.json data/forward-learning/ public/daily-trends.json public/prospective-summary.json public/prospective-model-comparison.json public/selective-five-backfill.json public/data/ data/frame-index.json
           if git diff --cached --quiet; then
             echo 'No new completed result data.'
             exit 0
