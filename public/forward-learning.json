@@ -1,0 +1,120 @@
+{
+  "state": {
+    "active": null,
+    "trial": null,
+    "history": [
+      {
+        "event": "no-change",
+        "id": "learn-20270102142813672",
+        "at": "2027-01-02T14:28:13.672Z",
+        "weights": [
+          0.31000000000000005,
+          0.2,
+          0.18,
+          0.15,
+          0.16
+        ],
+        "previousWeights": [
+          0.28,
+          0.23,
+          0.18,
+          0.15,
+          0.16
+        ],
+        "train": 364,
+        "hold": 156,
+        "baseline": {
+          "n": 156,
+          "payout": 83200,
+          "hits": 52
+        },
+        "candidate": {
+          "n": 156,
+          "payout": 249600,
+          "hits": 156
+        },
+        "lossBefore": 3.237989868017515,
+        "lossAfter": 3.237989868017515,
+        "discoveryFrom": "2027-01-01T00:00:00.000Z",
+        "discoveryTo": "2027-01-01T08:39:00.000Z"
+      }
+    ],
+    "lastDiscovery": "2027-01-02T14:28:13.672Z"
+  },
+  "versions": {
+    "five-v1-confidence40": {
+      "total": 520,
+      "settled": 520,
+      "hits": 174,
+      "payout": 278400
+    }
+  },
+  "factors": [
+    {
+      "key": "win",
+      "high": {
+        "n": 520,
+        "payout": 278400,
+        "hits": 174
+      },
+      "low": {
+        "n": 0,
+        "payout": 0,
+        "hits": 0
+      }
+    },
+    {
+      "key": "n2",
+      "high": {
+        "n": 520,
+        "payout": 278400,
+        "hits": 174
+      },
+      "low": {
+        "n": 0,
+        "payout": 0,
+        "hits": 0
+      }
+    },
+    {
+      "key": "localWin",
+      "high": {
+        "n": 520,
+        "payout": 278400,
+        "hits": 174
+      },
+      "low": {
+        "n": 0,
+        "payout": 0,
+        "hits": 0
+      }
+    },
+    {
+      "key": "l2",
+      "high": {
+        "n": 520,
+        "payout": 278400,
+        "hits": 174
+      },
+      "low": {
+        "n": 0,
+        "payout": 0,
+        "hits": 0
+      }
+    },
+    {
+      "key": "m2",
+      "high": {
+        "n": 520,
+        "payout": 278400,
+        "hits": 174
+      },
+      "low": {
+        "n": 0,
+        "payout": 0,
+        "hits": 0
+      }
+    }
+  ],
+  "featureRecords": 520
+}
