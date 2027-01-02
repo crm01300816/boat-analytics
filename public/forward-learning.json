@@ -41,21 +41,14 @@
     ],
     "lastDiscovery": "2027-01-02T14:28:13.672Z"
   },
-  "versions": {
-    "five-v1-confidence40": {
-      "total": 520,
-      "settled": 520,
-      "hits": 174,
-      "payout": 278400
-    }
-  },
+  "versions": {},
   "factors": [
     {
       "key": "win",
       "high": {
-        "n": 520,
-        "payout": 278400,
-        "hits": 174
+        "n": 0,
+        "payout": 0,
+        "hits": 0
       },
       "low": {
         "n": 0,
@@ -66,9 +59,9 @@
     {
       "key": "n2",
       "high": {
-        "n": 520,
-        "payout": 278400,
-        "hits": 174
+        "n": 0,
+        "payout": 0,
+        "hits": 0
       },
       "low": {
         "n": 0,
@@ -79,9 +72,9 @@
     {
       "key": "localWin",
       "high": {
-        "n": 520,
-        "payout": 278400,
-        "hits": 174
+        "n": 0,
+        "payout": 0,
+        "hits": 0
       },
       "low": {
         "n": 0,
@@ -92,9 +85,9 @@
     {
       "key": "l2",
       "high": {
-        "n": 520,
-        "payout": 278400,
-        "hits": 174
+        "n": 0,
+        "payout": 0,
+        "hits": 0
       },
       "low": {
         "n": 0,
@@ -105,9 +98,9 @@
     {
       "key": "m2",
       "high": {
-        "n": 520,
-        "payout": 278400,
-        "hits": 174
+        "n": 0,
+        "payout": 0,
+        "hits": 0
       },
       "low": {
         "n": 0,
@@ -116,5 +109,5 @@
       }
     }
   ],
-  "featureRecords": 520
+  "featureRecords": 0
 }
